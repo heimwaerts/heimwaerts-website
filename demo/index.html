@@ -242,7 +242,7 @@ p {
   min-height: 52px;
   padding: 0 24px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #3fd3c2, #22b3a6);
+  background: linear-gradient(135deg, #0f7f74, #0b6b62);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -1795,6 +1795,16 @@ p {
   background: rgba(127, 140, 160, 0.08);
 }
 
+/* Gut sichtbare Tastatur-Markierung überall */
+:focus-visible {
+  outline: 3px solid #0f7f74;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.knopf:focus-visible {
+  outline-color: #14213d;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1899,6 +1909,9 @@ p {
   background: #10192c;
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+:root:not([data-theme="light"]) :focus-visible {
+  outline-color: #5fe0d2;
 }
 
 }
@@ -2006,6 +2019,9 @@ p {
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
+:root[data-theme="dark"] :focus-visible {
+  outline-color: #5fe0d2;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2047,7 +2063,7 @@ p {
 
 <section class="glas karte kontakt-karte">
   <h2>Möchtest du die echte App testen?</h2>
-  <p>Die App ist noch in Entwicklung. Wenn du sie ausprobieren möchtest, schreib uns bitte. Wir melden uns bei dir.</p>
+  <p>Die App ist noch in Entwicklung. Wenn du sie ausprobieren möchtest, schreib uns bitte. Wir melden uns, sobald Testplätze frei sind.</p>
   <a class="knopf" href="mailto:info@heimwaerts-app.ch?subject=Ich%20m%C3%B6chte%20die%20echte%20App%20testen"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 H21 V18 H3 Z M3.5 7 L12 13 L20.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Schreib uns</a>
 </section>
 
@@ -2236,7 +2252,7 @@ p {
     { passive: true },
   );
 })();
-</script><script type="application/json" id="demo-daten">{"titel":"Klick dich durch","text":"So könnte sich heimwärts anfühlen. Tippe auf die Tabs unten, hake Aufgaben ab oder wische zur Seite.","tipps":["Aufgaben abhaken und den Fortschritt sehen","Zwischen Übersicht, Checkliste und Budget wechseln","Im Budget den Zeitraum umstellen"],"hinweis":"Demo mit Beispieldaten. Nicht alle Funktionen, keine echten Fristen.","seite":"Web-Demo","seitenBeschreibung":"Klick dich durch die Web-Demo von heimwärts: Übersicht, Checkliste und Budget mit Beispieldaten.","echtTitel":"Möchtest du die echte App testen?","echtText":"Die App ist noch in Entwicklung. Wenn du sie ausprobieren möchtest, schreib uns bitte. Wir melden uns bei dir.","echtKnopf":"Schreib uns","echtBetreff":"Ich möchte die echte App testen","app":{"tabs":["Übersicht","Checkliste","Budget"],"demo":"Demo","untertitel":"Beispiel: Umzug am {datum}","bisZumUmzug":"Bis zum Umzug","tage":"Tage","erledigt":"Erledigt","offen":"Offen","alsNaechstes":"Als Nächstes","alle":"Alle","fortschritt":"Dein Fortschritt","von":"{a} von {b}","allesErledigt":"Alles erledigt!","gruppen":{"vorher":"Vor dem Umzug","tag":"Am Umzugstag","nachher":"Nach dem Umzug"},"aufgaben":[["vorher","Alte Wohnung kündigen","erledigt"],["vorher","Umzugshilfe organisieren","noch 5 Tage"],["vorher","Internet ummelden","noch 9 Tage"],["vorher","Adressänderung bei der Post","noch 14 Tage"],["tag","Zählerstände notieren","am Umzugstag"],["tag","Wohnungsübergabe vorbereiten","am Umzugstag"],["nachher","Am neuen Wohnort anmelden","nach dem Umzug"],["nachher","Versicherungen anpassen","nach dem Umzug"]],"kontostand":"Kontostand heute","inZeit":"In {zeit}","zeiten":["30 Tagen","3 Monaten"],"zeitKurz":["30 Tage","3 Monate"],"verlauf":"Kontoverlauf","zahlungen":"Nächste Zahlungen","posten":[["Lohn",4200],["Miete",-1650],["Umzugsfirma",-1200]],"heute":"heute"}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
+</script><script type="application/json" id="demo-daten">{"titel":"Klick dich durch","text":"So könnte sich heimwärts anfühlen. Tippe auf die Tabs unten, hake Aufgaben ab oder wische zur Seite.","tipps":["Aufgaben abhaken und den Fortschritt sehen","Zwischen Übersicht, Checkliste und Budget wechseln","Im Budget den Zeitraum umstellen"],"hinweis":"Demo mit Beispieldaten. Nicht alle Funktionen, keine echten Fristen.","seite":"Web-Demo","seitenBeschreibung":"Klick dich durch die Web-Demo von heimwärts: Übersicht, Checkliste und Budget mit Beispieldaten.","echtTitel":"Möchtest du die echte App testen?","echtText":"Die App ist noch in Entwicklung. Wenn du sie ausprobieren möchtest, schreib uns bitte. Wir melden uns, sobald Testplätze frei sind.","echtKnopf":"Schreib uns","echtBetreff":"Ich möchte die echte App testen","app":{"tabs":["Übersicht","Checkliste","Budget"],"demo":"Demo","untertitel":"Beispiel: Umzug am {datum}","bisZumUmzug":"Bis zum Umzug","tage":"Tage","erledigt":"Erledigt","offen":"Offen","alsNaechstes":"Als Nächstes","alle":"Alle","fortschritt":"Dein Fortschritt","von":"{a} von {b}","allesErledigt":"Alles erledigt!","gruppen":{"vorher":"Vor dem Umzug","tag":"Am Umzugstag","nachher":"Nach dem Umzug"},"aufgaben":[["vorher","Alte Wohnung kündigen","erledigt"],["vorher","Umzugshilfe organisieren","noch 5 Tage"],["vorher","Internet ummelden","noch 9 Tage"],["vorher","Adressänderung bei der Post","noch 14 Tage"],["tag","Zählerstände notieren","am Umzugstag"],["tag","Wohnungsübergabe vorbereiten","am Umzugstag"],["nachher","Am neuen Wohnort anmelden","nach dem Umzug"],["nachher","Versicherungen anpassen","nach dem Umzug"]],"kontostand":"Kontostand heute","inZeit":"In {zeit}","zeiten":["30 Tagen","3 Monaten"],"zeitKurz":["30 Tage","3 Monate"],"verlauf":"Kontoverlauf","zahlungen":"Nächste Zahlungen","posten":[["Lohn",4200],["Miete",-1650],["Umzugsfirma",-1200]],"heute":"heute"}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
 // Nur Beispieldaten, nichts wird gespeichert oder verschickt.
 (function () {
   const wurzel = document.getElementById('proto');

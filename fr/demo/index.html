@@ -242,7 +242,7 @@ p {
   min-height: 52px;
   padding: 0 24px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #3fd3c2, #22b3a6);
+  background: linear-gradient(135deg, #0f7f74, #0b6b62);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -1795,6 +1795,16 @@ p {
   background: rgba(127, 140, 160, 0.08);
 }
 
+/* Gut sichtbare Tastatur-Markierung überall */
+:focus-visible {
+  outline: 3px solid #0f7f74;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.knopf:focus-visible {
+  outline-color: #14213d;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1899,6 +1909,9 @@ p {
   background: #10192c;
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+:root:not([data-theme="light"]) :focus-visible {
+  outline-color: #5fe0d2;
 }
 
 }
@@ -2006,6 +2019,9 @@ p {
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
+:root[data-theme="dark"] :focus-visible {
+  outline-color: #5fe0d2;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2047,7 +2063,7 @@ p {
 
 <section class="glas karte kontakt-karte">
   <h2>Tu veux tester la vraie app ?</h2>
-  <p>L’app est encore en développement. Si tu veux l’essayer, écris-nous. Nous te répondrons.</p>
+  <p>L’app est encore en développement. Si tu veux l’essayer, écris-nous. Nous te répondrons dès que des places de test sont libres.</p>
   <a class="knopf" href="mailto:info@heimwaerts-app.ch?subject=Je%20souhaite%20tester%20la%20vraie%20app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 H21 V18 H3 Z M3.5 7 L12 13 L20.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Écris-nous</a>
 </section>
 
@@ -2236,7 +2252,7 @@ p {
     { passive: true },
   );
 })();
-</script><script type="application/json" id="demo-daten">{"titel":"Clique pour découvrir","text":"Voici à quoi heimwärts pourrait ressembler. Touche les onglets en bas, coche des tâches ou glisse sur le côté.","tipps":["Cocher des tâches et voir la progression","Passer de l’aperçu aux tâches et au budget","Changer la période dans le budget"],"hinweis":"Démo avec des données d’exemple. Pas toutes les fonctions, pas de vrais délais.","seite":"Démo web","seitenBeschreibung":"Découvre la démo web de heimwärts : aperçu, tâches et budget avec des données d’exemple.","echtTitel":"Tu veux tester la vraie app ?","echtText":"L’app est encore en développement. Si tu veux l’essayer, écris-nous. Nous te répondrons.","echtKnopf":"Écris-nous","echtBetreff":"Je souhaite tester la vraie app","app":{"tabs":["Aperçu","Tâches","Budget"],"demo":"Démo","untertitel":"Exemple : déménagement le {datum}","bisZumUmzug":"Avant le déménagement","tage":"jours","erledigt":"Terminé","offen":"À faire","alsNaechstes":"À faire ensuite","alle":"Tout","fortschritt":"Ta progression","von":"{a} sur {b}","allesErledigt":"Tout est fait !","gruppen":{"vorher":"Avant le déménagement","tag":"Le jour J","nachher":"Après le déménagement"},"aufgaben":[["vorher","Résilier l’ancien logement","terminé"],["vorher","Organiser de l’aide","encore 5 jours"],["vorher","Transférer internet","encore 9 jours"],["vorher","Changer d’adresse à la Poste","encore 14 jours"],["tag","Noter les compteurs","le jour J"],["tag","Préparer la remise du logement","le jour J"],["nachher","S’annoncer au nouveau domicile","après le déménagement"],["nachher","Adapter les assurances","après le déménagement"]],"kontostand":"Solde aujourd’hui","inZeit":"Dans {zeit}","zeiten":["30 jours","3 mois"],"zeitKurz":["30 jours","3 mois"],"verlauf":"Évolution du compte","zahlungen":"Prochains paiements","posten":[["Salaire",4200],["Loyer",-1650],["Déménageurs",-1200]],"heute":"auj."}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
+</script><script type="application/json" id="demo-daten">{"titel":"Clique pour découvrir","text":"Voici à quoi heimwärts pourrait ressembler. Touche les onglets en bas, coche des tâches ou glisse sur le côté.","tipps":["Cocher des tâches et voir la progression","Passer de l’aperçu aux tâches et au budget","Changer la période dans le budget"],"hinweis":"Démo avec des données d’exemple. Pas toutes les fonctions, pas de vrais délais.","seite":"Démo web","seitenBeschreibung":"Découvre la démo web de heimwärts : aperçu, tâches et budget avec des données d’exemple.","echtTitel":"Tu veux tester la vraie app ?","echtText":"L’app est encore en développement. Si tu veux l’essayer, écris-nous. Nous te répondrons dès que des places de test sont libres.","echtKnopf":"Écris-nous","echtBetreff":"Je souhaite tester la vraie app","app":{"tabs":["Aperçu","Tâches","Budget"],"demo":"Démo","untertitel":"Exemple : déménagement le {datum}","bisZumUmzug":"Avant le déménagement","tage":"jours","erledigt":"Terminé","offen":"À faire","alsNaechstes":"À faire ensuite","alle":"Tout","fortschritt":"Ta progression","von":"{a} sur {b}","allesErledigt":"Tout est fait !","gruppen":{"vorher":"Avant le déménagement","tag":"Le jour J","nachher":"Après le déménagement"},"aufgaben":[["vorher","Résilier l’ancien logement","terminé"],["vorher","Organiser de l’aide","encore 5 jours"],["vorher","Transférer internet","encore 9 jours"],["vorher","Changer d’adresse à la Poste","encore 14 jours"],["tag","Noter les compteurs","le jour J"],["tag","Préparer la remise du logement","le jour J"],["nachher","S’annoncer au nouveau domicile","après le déménagement"],["nachher","Adapter les assurances","après le déménagement"]],"kontostand":"Solde aujourd’hui","inZeit":"Dans {zeit}","zeiten":["30 jours","3 mois"],"zeitKurz":["30 jours","3 mois"],"verlauf":"Évolution du compte","zahlungen":"Prochains paiements","posten":[["Salaire",4200],["Loyer",-1650],["Déménageurs",-1200]],"heute":"auj."}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
 // Nur Beispieldaten, nichts wird gespeichert oder verschickt.
 (function () {
   const wurzel = document.getElementById('proto');

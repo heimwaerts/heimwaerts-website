@@ -242,7 +242,7 @@ p {
   min-height: 52px;
   padding: 0 24px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #3fd3c2, #22b3a6);
+  background: linear-gradient(135deg, #0f7f74, #0b6b62);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -1795,6 +1795,16 @@ p {
   background: rgba(127, 140, 160, 0.08);
 }
 
+/* Gut sichtbare Tastatur-Markierung überall */
+:focus-visible {
+  outline: 3px solid #0f7f74;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.knopf:focus-visible {
+  outline-color: #14213d;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1899,6 +1909,9 @@ p {
   background: #10192c;
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+:root:not([data-theme="light"]) :focus-visible {
+  outline-color: #5fe0d2;
 }
 
 }
@@ -2006,6 +2019,9 @@ p {
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
+:root[data-theme="dark"] :focus-visible {
+  outline-color: #5fe0d2;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2034,7 +2050,7 @@ p {
 
 <article class="glas karte text">
   <h1>Protezione dei dati</h1>
-  <p class="klein">Versione: 26.11.2026</p>
+  <p class="klein">Versione: 02.12.2026</p>
   <h2>In breve</h2>
   <p>I tuoi dati restano sul tuo telefono. Non abbiamo server, account, tracciamento né pubblicità. Non vediamo mai i tuoi dati.</p>
   <h2>Responsabile</h2>
@@ -2049,8 +2065,6 @@ p {
   <p>I promemoria li pianifica il tuo telefono da solo, senza server. Puoi revocare il permesso per le notifiche in qualsiasi momento nelle impostazioni del telefono.</p>
   <h2>Link verso l’esterno</h2>
   <p>Se tocchi un link, un numero di telefono o un indirizzo e-mail, si apre un’altra app, per esempio il browser. Lì valgono le sue regole sulla protezione dei dati.</p>
-  <h2>Versione di prova in Expo Go</h2>
-  <p>Finché provi heimwärts nell’app Expo Go, valgono anche le regole sulla protezione dei dati di Expo. Expo può raccogliere dati tecnici.</p>
   <h2>Sicurezza e backup</h2>
   <p>Proteggi il telefono con un codice. I backup del telefono (p. es. iCloud o Google) possono contenere anche i dati di heimwärts.</p>
   <h2>Cancellazione e i tuoi diritti</h2>

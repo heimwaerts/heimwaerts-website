@@ -242,7 +242,7 @@ p {
   min-height: 52px;
   padding: 0 24px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #3fd3c2, #22b3a6);
+  background: linear-gradient(135deg, #0f7f74, #0b6b62);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -1795,6 +1795,16 @@ p {
   background: rgba(127, 140, 160, 0.08);
 }
 
+/* Gut sichtbare Tastatur-Markierung überall */
+:focus-visible {
+  outline: 3px solid #0f7f74;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.knopf:focus-visible {
+  outline-color: #14213d;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1899,6 +1909,9 @@ p {
   background: #10192c;
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+:root:not([data-theme="light"]) :focus-visible {
+  outline-color: #5fe0d2;
 }
 
 }
@@ -2006,6 +2019,9 @@ p {
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
+:root[data-theme="dark"] :focus-visible {
+  outline-color: #5fe0d2;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2047,7 +2063,7 @@ p {
 
 <section class="glas karte kontakt-karte">
   <h2>Want to test the real app?</h2>
-  <p>The app is still in development. If you would like to try it, please write to us. We will get back to you.</p>
+  <p>The app is still in development. If you would like to try it, please write to us. We will get back to you as soon as test places are available.</p>
   <a class="knopf" href="mailto:info@heimwaerts-app.ch?subject=I%20would%20like%20to%20test%20the%20real%20app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 H21 V18 H3 Z M3.5 7 L12 13 L20.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Write to us</a>
 </section>
 
@@ -2236,7 +2252,7 @@ p {
     { passive: true },
   );
 })();
-</script><script type="application/json" id="demo-daten">{"titel":"Click through it","text":"This is how heimwärts could feel. Tap the tabs at the bottom, tick off tasks or swipe sideways.","tipps":["Tick off tasks and watch your progress","Switch between overview, checklist and budget","Change the time range in the budget"],"hinweis":"Demo with sample data. Not all features, no real deadlines.","seite":"Web demo","seitenBeschreibung":"Click through the heimwärts web demo: overview, checklist and budget with sample data.","echtTitel":"Want to test the real app?","echtText":"The app is still in development. If you would like to try it, please write to us. We will get back to you.","echtKnopf":"Write to us","echtBetreff":"I would like to test the real app","app":{"tabs":["Overview","Checklist","Budget"],"demo":"Demo","untertitel":"Example: moving on {datum}","bisZumUmzug":"Until moving day","tage":"days","erledigt":"Done","offen":"Open","alsNaechstes":"Up next","alle":"All","fortschritt":"Your progress","von":"{a} of {b}","allesErledigt":"All done!","gruppen":{"vorher":"Before the move","tag":"On moving day","nachher":"After the move"},"aufgaben":[["vorher","Give notice on your old flat","done"],["vorher","Organise moving help","5 days left"],["vorher","Move your internet","9 days left"],["vorher","Change address at the post office","14 days left"],["tag","Note the meter readings","on moving day"],["tag","Prepare the flat handover","on moving day"],["nachher","Register at your new home","after the move"],["nachher","Update your insurance","after the move"]],"kontostand":"Balance today","inZeit":"In {zeit}","zeiten":["30 days","3 months"],"zeitKurz":["30 days","3 months"],"verlauf":"Account history","zahlungen":"Upcoming payments","posten":[["Salary",4200],["Rent",-1650],["Removal company",-1200]],"heute":"today"}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
+</script><script type="application/json" id="demo-daten">{"titel":"Click through it","text":"This is how heimwärts could feel. Tap the tabs at the bottom, tick off tasks or swipe sideways.","tipps":["Tick off tasks and watch your progress","Switch between overview, checklist and budget","Change the time range in the budget"],"hinweis":"Demo with sample data. Not all features, no real deadlines.","seite":"Web demo","seitenBeschreibung":"Click through the heimwärts web demo: overview, checklist and budget with sample data.","echtTitel":"Want to test the real app?","echtText":"The app is still in development. If you would like to try it, please write to us. We will get back to you as soon as test places are available.","echtKnopf":"Write to us","echtBetreff":"I would like to test the real app","app":{"tabs":["Overview","Checklist","Budget"],"demo":"Demo","untertitel":"Example: moving on {datum}","bisZumUmzug":"Until moving day","tage":"days","erledigt":"Done","offen":"Open","alsNaechstes":"Up next","alle":"All","fortschritt":"Your progress","von":"{a} of {b}","allesErledigt":"All done!","gruppen":{"vorher":"Before the move","tag":"On moving day","nachher":"After the move"},"aufgaben":[["vorher","Give notice on your old flat","done"],["vorher","Organise moving help","5 days left"],["vorher","Move your internet","9 days left"],["vorher","Change address at the post office","14 days left"],["tag","Note the meter readings","on moving day"],["tag","Prepare the flat handover","on moving day"],["nachher","Register at your new home","after the move"],["nachher","Update your insurance","after the move"]],"kontostand":"Balance today","inZeit":"In {zeit}","zeiten":["30 days","3 months"],"zeitKurz":["30 days","3 months"],"verlauf":"Account history","zahlungen":"Upcoming payments","posten":[["Salary",4200],["Rent",-1650],["Removal company",-1200]],"heute":"today"}}</script><script>// Klick-Demo auf heimwaerts-app.ch: ein kleines Handy mit Übersicht, Checkliste und Budget.
 // Nur Beispieldaten, nichts wird gespeichert oder verschickt.
 (function () {
   const wurzel = document.getElementById('proto');

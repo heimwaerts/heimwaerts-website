@@ -242,7 +242,7 @@ p {
   min-height: 52px;
   padding: 0 24px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #3fd3c2, #22b3a6);
+  background: linear-gradient(135deg, #0f7f74, #0b6b62);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -1795,6 +1795,16 @@ p {
   background: rgba(127, 140, 160, 0.08);
 }
 
+/* Gut sichtbare Tastatur-Markierung überall */
+:focus-visible {
+  outline: 3px solid #0f7f74;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+.knopf:focus-visible {
+  outline-color: #14213d;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1899,6 +1909,9 @@ p {
   background: #10192c;
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+:root:not([data-theme="light"]) :focus-visible {
+  outline-color: #5fe0d2;
 }
 
 }
@@ -2006,6 +2019,9 @@ p {
   border-color: rgba(255, 255, 255, 0.1);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
+:root[data-theme="dark"] :focus-visible {
+  outline-color: #5fe0d2;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2034,11 +2050,11 @@ p {
 
 <article class="glas karte text">
   <h1>CG et conditions d’utilisation</h1>
-  <p class="klein">Version : 26.11.2026</p>
+  <p class="klein">Version : 02.12.2026</p>
   <h2>De quoi il s’agit</h2>
-  <p>heimwärts est une jeune start-up suisse, encore en développement. Ces conditions s’appliquent à l’app et au site heimwaerts-app.ch. En les utilisant, tu les acceptes.</p>
+  <p>heimwärts est une jeune start-up suisse, encore en développement. Ces conditions s’appliquent à l’app et au site heimwaerts-app.ch. Si tu utilises heimwärts, ces conditions s’appliquent.</p>
   <h2>Encore en développement</h2>
-  <p>L’app est une démo (prototype). Elle montre comment heimwärts devrait fonctionner, mais ce n’est pas encore un produit fini. Des fonctions peuvent manquer, changer ou contenir des erreurs. Ne te fie pas à l’app pour de vraies décisions.</p>
+  <p>L’app est une démo (prototype). Elle montre comment heimwärts devrait fonctionner, mais ce n’est pas encore un produit fini. Des fonctions peuvent manquer, changer ou contenir des erreurs. Vérifie donc toujours les informations importantes auprès du service compétent.</p>
   <h2>Pas une offre officielle</h2>
   <p>heimwärts est indépendant et n’est pas une offre d’une commune, d’un canton ou de la Confédération. L’app ne remplace pas l’annonce officielle d’arrivée et de départ. Tu la fais via eUmzugCH ou au guichet de ta commune. Seules les informations des autorités font foi.</p>
   <h2>Aucune garantie sur les contenus</h2>
@@ -2050,7 +2066,7 @@ p {
   <h2>Gratuit</h2>
   <p>L’utilisation est gratuite. Il n’y a pas de fonctions payantes. Si cela change, nous t’en informerons avant, et des conditions séparées s’appliqueront.</p>
   <h2>Disponibilité et versions de test</h2>
-  <p>Il n’existe aucun droit à ce que l’app ou le site fonctionnent en tout temps. Les versions de test peuvent contenir des erreurs. Les données enregistrées peuvent être perdues lors de mises à jour.</p>
+  <p>Il n’existe aucun droit à ce que l’app ou le site fonctionnent en tout temps. Les versions de test peuvent contenir des erreurs.</p>
   <h2>Utilisation autorisée</h2>
   <p>Tu utilises heimwärts uniquement pour ta propre planification. Les abus sont interdits, par exemple les attaques contre l’app ou le site.</p>
   <h2>Droits sur heimwärts</h2>
