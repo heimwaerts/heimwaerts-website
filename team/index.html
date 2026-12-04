@@ -1560,6 +1560,17 @@ p {
   font-weight: 800;
   position: relative;
 }
+.avatar.mit-foto {
+  width: 120px;
+  height: 120px;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
 .avatar::after {
   content: '';
   position: absolute;
@@ -2056,17 +2067,17 @@ p {
 
 <section class="team-raster">
   <article class="glas karte person">
-    <div class="avatar ton0" aria-hidden="true">J</div>
+    <div class="avatar ton0 mit-foto" aria-hidden="true"><img src="/bilder/team-janis.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></div>
     <h3>Janis</h3>
     <p class="klein">Mitgründer</p>
   </article>
   <article class="glas karte person">
-    <div class="avatar ton3" aria-hidden="true">N</div>
+    <div class="avatar ton3 mit-foto" aria-hidden="true"><img src="/bilder/team-noe.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></div>
     <h3>Noé</h3>
     <p class="klein">Mitgründer</p>
   </article>
   <article class="glas karte person">
-    <div class="avatar ton1" aria-hidden="true">L</div>
+    <div class="avatar ton1 mit-foto" aria-hidden="true"><img src="/bilder/team-luc.webp" alt="" width="120" height="120" loading="lazy" decoding="async"></div>
     <h3>Luc</h3>
     <p class="klein">Mitgründer</p>
   </article>
