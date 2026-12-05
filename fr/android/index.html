@@ -1874,6 +1874,113 @@ p {
 .anleitung-knopf {
   margin: 20px 0 0;
 }
+/* Gezeichnete App-Store-Bilder in der iPhone-Anleitung (immer hell, wie auf dem iPhone) */
+.schritt > div {
+  flex: 1;
+  min-width: 0;
+}
+.inline-icon {
+  display: inline-block;
+  vertical-align: -6px;
+  margin: 0 2px;
+  line-height: 0;
+}
+.inline-icon .store-icon {
+  filter: drop-shadow(0 1px 2px rgba(20, 33, 61, 0.25));
+}
+.ios-bild {
+  margin-top: 14px;
+  max-width: 340px;
+  padding: 14px;
+  border-radius: 22px;
+  background: #f2f2f7;
+  border: 1px solid rgba(20, 33, 61, 0.1);
+  color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  display: grid;
+  gap: 12px;
+}
+.ios-suche {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #e3e3e8;
+  color: #8a8a8e;
+  font-size: 16px;
+}
+.ios-suche span {
+  color: #000;
+}
+.ios-cursor {
+  width: 2px;
+  height: 18px;
+  margin-left: -6px;
+  background: #0a84ff;
+}
+.ios-tabs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 6px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-size: 11px;
+  color: #8a8a8e;
+}
+.ios-tabs span {
+  padding: 6px 8px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.ios-tabs .aktiv {
+  color: #0a84ff;
+  font-weight: 600;
+  background: #e8f1ff;
+}
+.ios-zeile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 16px;
+  background: #fff;
+}
+.ios-zeile .store-icon {
+  flex: none;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.ios-name {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  font-size: 16px;
+}
+.ios-name small {
+  color: #8a8a8e;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ios-knopf {
+  flex: none;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: #e9e9ee;
+  color: #0a84ff;
+  font-weight: 700;
+  font-size: 15px;
+}
+/* Kreis, der zeigt, wo man tippen soll */
+.tipp {
+  box-shadow: 0 0 0 3px rgba(46, 196, 182, 0.9);
+}
 
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
