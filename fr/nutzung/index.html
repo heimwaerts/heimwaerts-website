@@ -1816,6 +1816,64 @@ p {
   outline-color: #14213d;
 }
 
+/* Anleitungen für Testende (/iphone, /android) */
+.anleitung-kopf {
+  max-width: 760px;
+}
+.demo-warnung {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  border: 2px solid #f3c27a;
+  background: #fff7ea;
+}
+.demo-warnung h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+.demo-warnung p {
+  margin: 0;
+  color: #6b3d05;
+}
+.demo-warnung .kachel {
+  flex: none;
+}
+.schritte {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.schritt {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.schritt .nummer {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--tuerkis);
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 20px;
+}
+.schritt h3 {
+  margin: 4px 0 4px;
+  font-size: 19px;
+}
+.schritt p {
+  margin: 0;
+  color: var(--navy-weich);
+}
+.anleitung-knopf {
+  margin: 20px 0 0;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1923,6 +1981,13 @@ p {
 }
 :root:not([data-theme="light"]) :focus-visible {
   outline-color: #5fe0d2;
+}
+:root:not([data-theme="light"]) .demo-warnung {
+  background: rgba(255, 200, 87, 0.1);
+  border-color: rgba(255, 200, 87, 0.45);
+}
+:root:not([data-theme="light"]) .demo-warnung p {
+  color: #ffd27a;
 }
 
 }
@@ -2033,6 +2098,13 @@ p {
 :root[data-theme="dark"] :focus-visible {
   outline-color: #5fe0d2;
 }
+:root[data-theme="dark"] .demo-warnung {
+  background: rgba(255, 200, 87, 0.1);
+  border-color: rgba(255, 200, 87, 0.45);
+}
+:root[data-theme="dark"] .demo-warnung p {
+  color: #ffd27a;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2065,7 +2137,7 @@ p {
   <h2>De quoi il s’agit</h2>
   <p>heimwärts est une jeune start-up suisse, encore en développement. Ces conditions s’appliquent à l’app et au site heimwaerts-app.ch. Si tu utilises heimwärts, ces conditions s’appliquent.</p>
   <h2>Encore en développement</h2>
-  <p>L’app est une démo (prototype). Elle montre comment heimwärts devrait fonctionner, mais ce n’est pas encore un produit fini. Des fonctions peuvent manquer, changer ou contenir des erreurs. Vérifie donc toujours les informations importantes auprès du service compétent.</p>
+  <p>L’app est une démo (prototype) et n’est pas encore terminée. Les informations ne sont pas encore exactes ni vérifiées. Utilise donc heimwärts seulement pour essayer, pas encore pour ton vrai déménagement. Seul le service compétent peut te donner les délais et les frais qui font foi.</p>
   <h2>Pas une offre officielle</h2>
   <p>heimwärts est indépendant et n’est pas une offre d’une commune, d’un canton ou de la Confédération. L’app ne remplace pas l’annonce officielle d’arrivée et de départ. Tu la fais via eUmzugCH ou au guichet de ta commune. Seules les informations des autorités font foi.</p>
   <h2>Aucune garantie sur les contenus</h2>

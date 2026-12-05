@@ -1816,6 +1816,64 @@ p {
   outline-color: #14213d;
 }
 
+/* Anleitungen für Testende (/iphone, /android) */
+.anleitung-kopf {
+  max-width: 760px;
+}
+.demo-warnung {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  border: 2px solid #f3c27a;
+  background: #fff7ea;
+}
+.demo-warnung h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+.demo-warnung p {
+  margin: 0;
+  color: #6b3d05;
+}
+.demo-warnung .kachel {
+  flex: none;
+}
+.schritte {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.schritt {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.schritt .nummer {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--tuerkis);
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 20px;
+}
+.schritt h3 {
+  margin: 4px 0 4px;
+  font-size: 19px;
+}
+.schritt p {
+  margin: 0;
+  color: var(--navy-weich);
+}
+.anleitung-knopf {
+  margin: 20px 0 0;
+}
+
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
    einmal für die eigene Wahl im Menü (data-theme="dark"). */
@@ -1923,6 +1981,13 @@ p {
 }
 :root:not([data-theme="light"]) :focus-visible {
   outline-color: #5fe0d2;
+}
+:root:not([data-theme="light"]) .demo-warnung {
+  background: rgba(255, 200, 87, 0.1);
+  border-color: rgba(255, 200, 87, 0.45);
+}
+:root:not([data-theme="light"]) .demo-warnung p {
+  color: #ffd27a;
 }
 
 }
@@ -2033,6 +2098,13 @@ p {
 :root[data-theme="dark"] :focus-visible {
   outline-color: #5fe0d2;
 }
+:root[data-theme="dark"] .demo-warnung {
+  background: rgba(255, 200, 87, 0.1);
+  border-color: rgba(255, 200, 87, 0.45);
+}
+:root[data-theme="dark"] .demo-warnung p {
+  color: #ffd27a;
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"heimwärts","url":"https://heimwaerts-app.ch/","logo":"https://heimwaerts-app.ch/signatur/heimwaerts-logo.png","email":"info@heimwaerts-app.ch","sameAs":["https://www.instagram.com/heimwaertsapp","https://www.linkedin.com/company/heimwaertsapp","https://www.youtube.com/@heimwaertsapp","https://www.threads.net/@heimwaertsapp","https://x.com/heimwaertsapp","https://www.pinterest.com/heimwaertsapp"]}</script>
 </head>
@@ -2063,7 +2135,7 @@ p {
   <div>
     <p class="etikett">Demo web</p>
     <h1>Prova a cliccare</h1>
-    <p class="gross">Ecco come potrebbe essere heimwärts. Tocca le schede in basso, spunta i compiti o scorri di lato.</p>
+    <p class="gross">Ecco come potrebbe essere heimwärts. Provalo nel telefono:</p>
     <ul class="tipps"><li><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Spuntare i compiti e vedere i progressi</li><li><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Passare da panoramica a lista e budget</li><li><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Cambiare il periodo nel budget</li></ul>
     <p class="demo-hinweis">Demo con dati di esempio. Non tutte le funzioni, nessuna scadenza reale.</p>
   </div>
@@ -2074,7 +2146,7 @@ p {
 
 <section class="glas karte kontakt-karte">
   <h2>Vuoi provare la vera app?</h2>
-  <p>L’app è ancora in fase di sviluppo. Se vuoi provarla, scrivici. Ti risponderemo appena ci sono posti di test liberi.</p>
+  <p>L’app è ancora in fase di sviluppo. Se vuoi provarla, scrivici. Ti risponderemo.</p>
   <a class="knopf" href="mailto:info@heimwaerts-app.ch?subject=Vorrei%20provare%20la%20vera%20app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 H21 V18 H3 Z M3.5 7 L12 13 L20.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Scrivici</a>
 </section>
 
@@ -2087,6 +2159,6 @@ p {
   <nav><a href="/it/nutzung/">CG e condizioni d’uso</a><a href="/it/datenschutz/">Protezione dei dati</a><a href="/it/impressum/">Note legali</a><a href="/it/lizenzen/">Licenze open source</a><a href="mailto:info@heimwaerts-app.ch">Contatto</a></nav>
   <p>Startup in sviluppo · Non è un’offerta ufficiale · © 2026 heimwärts</p>
 </footer>
-<script src="/js/bewegung.js?v=78706d5e89"></script><script type="application/json" id="demo-daten">{"titel":"Prova a cliccare","text":"Ecco come potrebbe essere heimwärts. Tocca le schede in basso, spunta i compiti o scorri di lato.","tipps":["Spuntare i compiti e vedere i progressi","Passare da panoramica a lista e budget","Cambiare il periodo nel budget"],"hinweis":"Demo con dati di esempio. Non tutte le funzioni, nessuna scadenza reale.","seite":"Demo web","seitenBeschreibung":"Prova la demo web di heimwärts: panoramica, lista e budget con dati di esempio.","echtTitel":"Vuoi provare la vera app?","echtText":"L’app è ancora in fase di sviluppo. Se vuoi provarla, scrivici. Ti risponderemo appena ci sono posti di test liberi.","echtKnopf":"Scrivici","echtBetreff":"Vorrei provare la vera app","app":{"tabs":["Panoramica","Lista","Budget"],"demo":"Demo","untertitel":"Esempio: trasloco il {datum}","bisZumUmzug":"Al trasloco","tage":"giorni","erledigt":"Fatto","offen":"Da fare","alsNaechstes":"Prossimi passi","alle":"Tutti","fortschritt":"I tuoi progressi","von":"{a} di {b}","allesErledigt":"Tutto fatto!","gruppen":{"vorher":"Prima del trasloco","tag":"Il giorno del trasloco","nachher":"Dopo il trasloco"},"aufgaben":[["vorher","Disdire il vecchio appartamento","fatto"],["vorher","Organizzare un aiuto","ancora 5 giorni"],["vorher","Trasferire internet","ancora 9 giorni"],["vorher","Cambio d’indirizzo alla Posta","ancora 14 giorni"],["tag","Annotare i contatori","il giorno del trasloco"],["tag","Preparare la consegna","il giorno del trasloco"],["nachher","Notificarsi al nuovo domicilio","dopo il trasloco"],["nachher","Adeguare le assicurazioni","dopo il trasloco"]],"kontostand":"Saldo oggi","inZeit":"Tra {zeit}","zeiten":["30 giorni","3 mesi"],"zeitKurz":["30 giorni","3 mesi"],"verlauf":"Andamento del conto","zahlungen":"Prossimi pagamenti","posten":[["Stipendio",4200],["Affitto",-1650],["Ditta di traslochi",-1200]],"heute":"oggi"}}</script><script src="/js/demo.js?v=56cd242b35"></script>
+<script src="/js/bewegung.js?v=78706d5e89"></script><script type="application/json" id="demo-daten">{"titel":"Prova a cliccare","text":"Ecco come potrebbe essere heimwärts. Provalo nel telefono:","tipps":["Spuntare i compiti e vedere i progressi","Passare da panoramica a lista e budget","Cambiare il periodo nel budget"],"hinweis":"Demo con dati di esempio. Non tutte le funzioni, nessuna scadenza reale.","seite":"Demo web","seitenBeschreibung":"Prova la demo web di heimwärts: panoramica, lista e budget con dati di esempio.","echtTitel":"Vuoi provare la vera app?","echtText":"L’app è ancora in fase di sviluppo. Se vuoi provarla, scrivici. Ti risponderemo.","echtKnopf":"Scrivici","echtBetreff":"Vorrei provare la vera app","app":{"tabs":["Panoramica","Lista","Budget"],"demo":"Demo","untertitel":"Esempio: trasloco il {datum}","bisZumUmzug":"Al trasloco","tage":"giorni","erledigt":"Fatto","offen":"Da fare","alsNaechstes":"Prossimi passi","alle":"Tutti","fortschritt":"I tuoi progressi","von":"{a} di {b}","allesErledigt":"Tutto fatto!","gruppen":{"vorher":"Prima del trasloco","tag":"Il giorno del trasloco","nachher":"Dopo il trasloco"},"aufgaben":[["vorher","Disdire il vecchio appartamento","fatto"],["vorher","Organizzare un aiuto","ancora 5 giorni"],["vorher","Trasferire internet","ancora 9 giorni"],["vorher","Cambio d’indirizzo alla Posta","ancora 14 giorni"],["tag","Annotare i contatori","il giorno del trasloco"],["tag","Preparare la consegna","il giorno del trasloco"],["nachher","Notificarsi al nuovo domicilio","dopo il trasloco"],["nachher","Adeguare le assicurazioni","dopo il trasloco"]],"kontostand":"Saldo oggi","inZeit":"Tra {zeit}","zeiten":["30 giorni","3 mesi"],"zeitKurz":["30 giorni","3 mesi"],"verlauf":"Andamento del conto","zahlungen":"Prossimi pagamenti","posten":[["Stipendio",4200],["Affitto",-1650],["Ditta di traslochi",-1200]],"heute":"oggi"}}</script><script src="/js/demo.js?v=56cd242b35"></script>
 </body>
 </html>
