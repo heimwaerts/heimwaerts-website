@@ -1981,6 +1981,149 @@ p {
 .tipp {
   box-shadow: 0 0 0 3px rgba(46, 196, 182, 0.9);
 }
+/* Gezeichnete Play-Store-Bilder in der Android-Anleitung */
+.and-bild {
+  margin-top: 14px;
+  max-width: 340px;
+  padding: 14px;
+  border-radius: 22px;
+  background: #f3f6fb;
+  border: 1px solid rgba(20, 33, 61, 0.1);
+  color: #1f1f1f;
+  font-family: Roboto, 'Google Sans', Arial, sans-serif;
+  display: grid;
+  gap: 10px;
+}
+.and-suche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 8px 8px 14px;
+  border-radius: 999px;
+  background: #e6ebf2;
+  color: #5f6368;
+  font-size: 14px;
+}
+.and-suche span {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.and-profil {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #7b5cd6;
+  color: #fff;
+  font-size: 14px;
+}
+.and-konto {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: #fff;
+  font-size: 14px;
+}
+.and-konto span {
+  flex: 1;
+  min-width: 0;
+}
+.and-haken {
+  font-style: normal;
+  color: #01875f;
+  font-weight: 700;
+}
+.and-mail {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 16px;
+  background: #fff;
+  font-size: 14px;
+}
+.and-von {
+  font-weight: 700;
+}
+.and-link {
+  justify-self: start;
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #1a73e8;
+  text-decoration: underline;
+  word-break: break-all;
+}
+.and-seite,
+.and-zeile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 16px;
+  background: #fff;
+}
+.and-seite {
+  flex-wrap: wrap;
+}
+.and-seite b {
+  flex: 1;
+}
+.and-seite .and-knopf {
+  flex-basis: 100%;
+  text-align: center;
+}
+.and-bild img {
+  flex: none;
+  border-radius: 12px;
+}
+.and-knopf {
+  flex: none;
+  padding: 8px 18px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+}
+.and-knopf.blau {
+  background: #1a73e8;
+}
+.and-knopf.gruen {
+  background: #01875f;
+}
+.inline-icon .play-icon {
+  vertical-align: -2px;
+}
+/* Bilder dürfen die Spalte auf schmalen Handys nicht breiter machen */
+.schritte,
+.schritt {
+  min-width: 0;
+}
+.and-zeile {
+  gap: 10px;
+  padding: 10px;
+}
+.and-zeile img {
+  width: 40px;
+  height: 40px;
+}
+.and-zeile .and-knopf {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+.and-link {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.ios-bild > *,
+.and-bild > * {
+  min-width: 0;
+}
 
 @media (prefers-color-scheme: dark) {
 /* Dunkles Design. :root:not([data-theme="light"]) wird beim Erzeugen ersetzt: einmal für die Geräte-Einstellung,
@@ -2256,19 +2399,28 @@ p {
 <ol class="schritte">
   <li class="glas karte schritt">
     <span class="nummer" aria-hidden="true">1</span>
-    <div><h3>Le bon compte Google</h3><p>Ouvre le Play Store et touche ta photo de profil en haut à droite. Vérifie que le compte Google actif est celui que tu nous as indiqué. Seul ce compte voit la version de test.</p></div>
+    <div><h3>Le bon compte Google</h3><p>Ouvre le <span class="inline-icon"><svg class="play-icon" width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 6v52l22-26Z" fill="#00a0ff"/><path d="M14 6l30 19-8 7Z" fill="#00d26a"/><path d="M14 58l30-19-8-7Z" fill="#ff3a44"/><path d="M44 25l10 7-10 7-8-7Z" fill="#ffbd00"/></svg></span> Play Store et touche ta photo de profil en haut à droite. Vérifie que le compte Google actif est celui que tu nous as indiqué. Seul ce compte voit la version de test.</p><div class="and-bild" aria-hidden="true">
+    <div class="and-suche"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher des applis et jeux</span><b class="and-profil tipp">A</b></div>
+    <div class="and-konto"><b class="and-profil">A</b><span>name@gmail.com</span><i class="and-haken">✓</i></div>
+  </div></div>
   </li>
   <li class="glas karte schritt">
     <span class="nummer" aria-hidden="true">2</span>
-    <div><h3>Ouvrir le lien de l’e-mail</h3><p>Ouvre le lien de test de notre e-mail directement sur ton téléphone Android.</p></div>
+    <div><h3>Ouvrir le lien de l’e-mail</h3><p>Ouvre le lien de test de notre e-mail directement sur ton téléphone Android.</p><div class="and-bild" aria-hidden="true">
+    <div class="and-mail"><span class="and-von">heimwärts</span><span class="and-link tipp">play.google.com/apps/testing</span></div>
+  </div></div>
   </li>
   <li class="glas karte schritt">
     <span class="nummer" aria-hidden="true">3</span>
-    <div><h3>Accepter l’invitation</h3><p>Touche « Devenir testeur » ou « Accepter l’invitation ». En anglais : « Become a tester » ou « Accept invite ».</p></div>
+    <div><h3>Accepter l’invitation</h3><p>Touche « Devenir testeur » ou « Accepter l’invitation ». En anglais : « Become a tester » ou « Accept invite ».</p><div class="and-bild" aria-hidden="true">
+    <div class="and-seite"><img src="/icon.png" width="48" height="48" alt=""><b>heimwärts</b><span class="and-knopf blau tipp">Devenir testeur</span></div>
+  </div></div>
   </li>
   <li class="glas karte schritt">
     <span class="nummer" aria-hidden="true">4</span>
-    <div><h3>Installer l’app</h3><p>Touche ensuite le lien vers le Play Store (p. ex. « Télécharger sur Google Play »), puis « Installer ».</p></div>
+    <div><h3>Installer l’app</h3><p>Touche ensuite le lien vers le Play Store (p. ex. « Télécharger sur Google Play »), puis « Installer ».</p><div class="and-bild" aria-hidden="true">
+    <div class="and-seite"><img src="/icon.png" width="48" height="48" alt=""><span class="ios-name"><b>heimwärts</b><small>Version de test</small></span><span class="and-knopf gruen tipp">Installer</span></div>
+  </div></div>
   </li>
 </ol>
 
